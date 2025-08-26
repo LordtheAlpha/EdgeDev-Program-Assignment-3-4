@@ -1,0 +1,33 @@
+*{
+    margin: 0;            /* Remove default margin */
+    padding: 0;           /* Remove default padding */
+    box-sizing: border-box; /* Include padding & border in size */
+}
+
+/* Flag container */
+.flag{
+    display: flex;            /* Arrange stripes side by side */
+    justify-content: flex-start; 
+    height: 500px;            
+    width: 600px;             
+    margin: 200px auto;       /* Center flag horizontally, push down */
+    border: 1px solid black;  /* Optional border around flag */
+}
+
+/* Blue stripe */
+.blue{
+    background-color: blue;
+    flex: 1;                  /* Equal width for all stripes */
+}
+
+/* White stripe */
+.white{
+    background-color: white;
+    flex: 1;
+}
+
+/* Red stripe */
+.red{
+    background-color: red;
+    flex: 1;
+}

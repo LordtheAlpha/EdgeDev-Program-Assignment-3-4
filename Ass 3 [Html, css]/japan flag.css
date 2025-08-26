@@ -1,0 +1,26 @@
+*{
+    margin: 0;            /* Remove default margin */
+    padding: 0;           /* Remove default padding */
+    box-sizing: border-box; /* Include padding & border in size */
+}
+
+/* Flag container */
+.flag{
+    display: flex;               /* Use flexbox */
+    justify-content: center;     /* Center horizontally */
+    align-items: center;         /* Center vertically */
+    height: 700px;               
+    width: 900px;                
+    margin: 200px auto;          /* Center the flag on page */
+    border: 1px solid black;     /* Optional border around flag */
+}
+
+/* Red circle for Japan flag */
+.red-dot{
+    height: 250px;              
+    width: 250px;               
+    background-color: red;       
+    border-radius: 50%;         /* Makes it a perfect circle */
+    text-align: center;          /* Centers any text inside (not used) */
+    /*margin-top: 210px;*/      /* Not needed due to flex centering */
+}

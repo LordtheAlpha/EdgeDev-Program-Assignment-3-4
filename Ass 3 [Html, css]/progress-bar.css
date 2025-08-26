@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box; /* Include padding & border in size */
+}
+
+.bar{
+    margin: 400px auto;      /* Center the bar */
+    border: 1px solid black; /* Outer border */
+    height: 40px;
+    width: 700px;
+    border-radius: 20px;
+    overflow: hidden;        /* Keep inner bar inside */
+}
+
+.inner-bar{
+    background-color: blueviolet; 
+    height: 100%;  
+    width: 50%;              /* Progress width */
+    border-radius: 20px;
+    text-align: center;
+}
+
+@keyframes move{
+    from{ width: 0%; }       /* Start empty */
+    to{ width: 50%; }        /* End half full */
+}
+
+.animate{
+    animation: move 3s ease-in 0.3s infinite; /* Animate progress */
+}
